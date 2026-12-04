@@ -1,0 +1,22 @@
+# Maven / Gradle / Java
+target/
+.mvn/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+node_modules/
+frontend/dist/
+
+# Local uploaded files & runtime data
+uploads/
+
+# Environment / local config overrides (if you use application-local.properties)
+src/main/resources/application-local.properties
+.env

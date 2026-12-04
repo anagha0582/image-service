@@ -1,0 +1,34 @@
+### 1. Upload test2.png
+POST http://localhost:8080/images
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="test2.png"
+Content-Type: image/png
+
+< C:\Users\AnaghaSmenon\Desktop\imageservice\test2.png
+--boundary--
+
+### 2. List all images (check the new ID for test2.png)
+GET http://localhost:8080/images
+
+### 3. View/Download image by ID (replace 11 with test2.png's ID)
+GET http://localhost:8080/images/11
+
+### 4. Resize (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/resize?width=200&height=150
+
+### 5. Crop (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/crop?x=10&y=10&width=100&height=100
+
+### 6. Rotate (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/rotate?angle=90
+
+### 7. Grayscale (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/grayscale
+
+### 8. Sepia (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/sepia
+
+### 9. Watermark (replace 11 with test2.png's ID)
+POST http://localhost:8080/images/11/watermark?text=SAMPLE

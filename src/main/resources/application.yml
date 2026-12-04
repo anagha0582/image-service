@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: anaghasmenon
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  jwt:
+    secret: c3VwZXJzZWNyZXRrZXlmb3JpbWFnZXNlcnZpY2VhcHBsaWNhdGlvbg==
+
+  storage:
+    path: ./uploads
