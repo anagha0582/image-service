@@ -83,6 +83,8 @@ http://localhost:8080
 - Image metadata extraction.
 - Improved validation and security.
 
+## Project URL: https://github.com/anagha0582/image-service
+
 ## Author
 
 **Anagha S Menon**
